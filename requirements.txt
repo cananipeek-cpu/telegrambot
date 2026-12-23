@@ -1,6 +1,0 @@
-aiogram
-playwright
-requests
-aiohttp
-qrcode
-pillow
