@@ -1,0 +1,6 @@
+aiogram==3.7.0
+playwright
+requests
+aiohttp
+qrcode
+pillow
